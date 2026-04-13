@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi, I'm Linson 👋
 
-<!--
-**linsonx/linsonx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔐 Security Engineer | Product Security | Application & Cloud Security  
 
-Here are some ideas to get you started:
+I focus on securing applications and cloud environments by identifying vulnerabilities, designing secure systems, and integrating security into development workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔍 What I Do
+- Perform secure code reviews and identify OWASP Top 10 vulnerabilities  
+- Design threat models using STRIDE and secure architecture principles  
+- Assess web and API security using tools like Burp Suite and OWASP ZAP  
+- Build security checks for AWS environments (IAM, S3, misconfigurations)  
+- Integrate security into CI/CD pipelines (DevSecOps approach)
+
+---
+
+## 🛠️ Tech Stack
+**Security:** OWASP Top 10, STRIDE, SAST, DAST, API Security  
+**Cloud:** AWS (IAM, S3, CloudTrail), CIS Benchmarks  
+**Tools:** Burp Suite, OWASP ZAP, Splunk  
+**Programming:** Python, Bash  
+**DevSecOps:** GitHub Actions, CI/CD Security  
+
+---
+
+## 📌 Featured Projects (Work in Progress)
+- 🔐 Secure Code Review & Vulnerability Analysis  
+- ☁️ AWS Security Audit & Misconfiguration Detection  
+- 🔄 DevSecOps Pipeline Security (SAST + Secrets Scanning)  
+- 🛡️ Secure Application Threat Modeling  
+
+---
+
+## 📚 Frameworks & Standards
+OWASP Top 10 | NIST | SOC 2 | ISO 27001 | MITRE ATT&CK  
+
+---
+
+## 🎯 Current Focus
+- Improving application security testing workflows  
+- Building cloud security automation tools  
+- Strengthening secure design and product security practices  
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/linsonrodrigues/  
